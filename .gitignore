@@ -19,3 +19,8 @@ venv/
 # Environment variables
 .env
 
+# Anaconda
+anaconda_projects/
+
+# Trained models
+*.model
